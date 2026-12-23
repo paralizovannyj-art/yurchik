@@ -1,0 +1,84 @@
+extends "res://characters/player/player.gd"
+## Игрок тестовой карты: обычный игрок (characters/player/player.tscn) + отладка.
+## Само управление и телефон — в characters/player/player.gd, здесь только тестовые клавиши.
+## WASD — ходьба, Shift — спринт, Ctrl/C — присесть, Пробел — прыжок,
+## L — день/ночь, R — вернуться на старт, Esc — отпустить мышь.
+## Телефон: Tab — взять в режиме управления (ближе, с меню), F — взять фонариком (как в CoF),
+## та же клавиша ещё раз — убрать; ПКМ — удар (когда меню закрыто); T — прислать тестовое SMS.
+## В меню: стрелки и колесо — листать, ЛКМ / Enter / E — выбрать, ПКМ / Backspace — назад,
+## Tab / Esc — убрать телефон, F — переключить на фонарик. Ходить можно.
+
+@export var day_ambient := 0.45
+@export var night_ambient := 0.02
+
+@onready var hud: Label = $HUD/Info
+
+var _spawn: Transform3D
+var _night := false
+var _hud_t := 0.0 # HUD обновляется 10 раз в секунду, а не каждый тик физики
+
+
+func _ready() -> void:
+	super._ready()
+	_spawn = global_transform
+	_apply_day_night()
+
+
+## Тестовые СМС на T — по кругу.
+const TEST_SMS := [
+	["Мама", "Юра, ты где? Уже темно, иди домой"],
+	["Димон", "Ты дома? Тут во дворе кто-то ходит, не выходи"],
+	["Kyivstar", "Ваш баланс: 0,40 грн. Пополните счёт."],
+]
+var _test_sms := 0
+
+
+func _unhandled_input(event: InputEvent) -> void:
+	super._unhandled_input(event)
+	if event is InputEventKey and event.pressed and not event.echo:
+		match event.physical_keycode:
+			KEY_L:
+				_night = not _night
+				_apply_day_night()
+			KEY_R:
+				_respawn()
+			KEY_T:
+				var m: Array = TEST_SMS[_test_sms % TEST_SMS.size()]
+				_test_sms += 1
+				phone.receive_sms(m[0], m[1])
+
+
+func _physics_process(delta: float) -> void:
+	super._physics_process(delta)
+	if global_position.y < -20.0:
+		_respawn()
+	_hud_t -= delta
+	if _hud_t > 0.0:
+		return
+	_hud_t = 0.1
+	var p := global_position
+	var state := "спринт" if sprinting else ("без сил" if exhausted else ("присел" if ducking else "шаг"))
+	if _is_fallen():
+		state = "упал"
+	hud.text = "Тестовая карта   WASD ходьба · Shift спринт · Ctrl/C присесть · Пробел прыжок · L день/ночь · R старт\n" \
+		+ "Телефон: Tab меню · F фонарик (ещё раз — убрать) · ПКМ удар · T новое SMS\n" \
+		+ "x %.1f  y %.2f  z %.1f   скорость %.2f м/с   %s%s   пол: %s\n" % [p.x, p.y, p.z, Vector2(velocity.x, velocity.z).length(), state, "  · лестница" if on_stairs else "", _surface()] \
+		+ "выносливость %d   здоровье %d%s   %s" % [int(stamina), int(health), "  · хромает" if is_low_health() else "", "ночь" if _night else "сумерки"]
+
+
+func _respawn() -> void:
+	global_transform = _spawn
+	velocity = Vector3.ZERO
+	health = max_health
+	stamina = 100.0
+	exhausted = false
+	sprinting = false
+
+
+func _apply_day_night() -> void:
+	var env_node := get_tree().current_scene.get_node_or_null("Environment/WorldEnvironment") as WorldEnvironment
+	var moon := get_tree().current_scene.get_node_or_null("Environment/Moon") as DirectionalLight3D
+	if env_node and env_node.environment:
+		env_node.environment.ambient_light_energy = night_ambient if _night else day_ambient
+	if moon:
+		moon.light_energy = 0.03 if _night else 0.5
