@@ -1,6 +1,6 @@
 [gd_resource type="StandardMaterial3D" format=3 uid="uid://cxsa7pwg0htct"]
 
-[ext_resource type="Texture2D" uid="uid://dbcsmvvsyl0c3" path="res://locations/apartment/textures/kt_backsplash.png" id="1_tex"]
+[ext_resource type="Texture2D" path="res://locations/apartment/textures/T_Wall_KitchenApron_256_A.png" id="1_tex"]
 
 [resource]
 resource_name = "kt_backsplash"

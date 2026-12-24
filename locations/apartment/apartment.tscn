@@ -181,6 +181,8 @@
 [ext_resource type="Texture2D" path="res://world/decals/DEC_Leak_02_128.png" id="dec_leak_02"]
 [ext_resource type="Texture2D" path="res://world/decals/DEC_Mold_01_128.png" id="dec_mold_01"]
 [ext_resource type="Texture2D" path="res://world/decals/DEC_Mold_02_128.png" id="dec_mold_02"]
+[ext_resource type="Texture2D" path="res://world/decals/DEC_MoldBath_01_128.png" id="dec_mold_bath_01"]
+[ext_resource type="Texture2D" path="res://world/decals/DEC_MoldBath_02_128.png" id="dec_mold_bath_02"]
 [ext_resource type="Texture2D" path="res://world/decals/DEC_Chip_01_128.png" id="dec_chip_01"]
 [ext_resource type="Texture2D" path="res://world/decals/DEC_Chip_02_128.png" id="dec_chip_02"]
 [ext_resource type="Texture2D" path="res://world/decals/DEC_Grime_01_128.png" id="dec_grime_01"]
@@ -1527,6 +1529,36 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.95, 8.4, 3.37)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.3210088, 0, 0, -0.09697819)
 
 [node name="Bathroom" type="Node3D" parent="." unique_id=1450708410]
+
+[node name="Decals" type="Node3D" parent="Bathroom"]
+
+[node name="MoldBath" type="Decal" parent="Bathroom/Decals"]
+transform = Transform3D(0, 1, 0, 0, 0, -1, -1, 0, 0, -10.15, 10.41, 0.05)
+size = Vector3(1, 0.3, 1)
+texture_albedo = ExtResource("dec_mold_bath_01")
+distance_fade_enabled = true
+distance_fade_begin = 15.0
+distance_fade_length = 4.0
+cull_mask = 1
+
+[node name="MoldShelf" type="Decal" parent="Bathroom/Decals"]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, -9, 10.41, 1.34)
+size = Vector3(1, 0.3, 1)
+texture_albedo = ExtResource("dec_mold_bath_02")
+distance_fade_enabled = true
+distance_fade_begin = 15.0
+distance_fade_length = 4.0
+cull_mask = 1
+
+[node name="MoldTowel" type="Decal" parent="Bathroom/Decals"]
+transform = Transform3D(0, -1, 0, 0, 0, -1, -1, 0, 0, -8.7, 10.41, -0.2)
+size = Vector3(1, 0.3, 1)
+texture_albedo = ExtResource("dec_mold_bath_01")
+modulate = Color(1, 1, 1, 0.8)
+distance_fade_enabled = true
+distance_fade_begin = 15.0
+distance_fade_length = 4.0
+cull_mask = 1
 
 [node name="Structure" type="Node3D" parent="Bathroom" unique_id=442586679]
 
