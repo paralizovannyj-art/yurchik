@@ -3,21 +3,20 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://duskfel2aggbg"
-path.s3tc="res://.godot/imported/yr_fabric.png-dba91d36d9fa06a9e3b3cdb874671e51.s3tc.ctex"
+path="res://.godot/imported/yr_fabric.png-dba91d36d9fa06a9e3b3cdb874671e51.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 generator_parameters={}
 
 [deps]
 
 source_file="res://locations/apartment/textures/yr_fabric.png"
-dest_files=["res://.godot/imported/yr_fabric.png-dba91d36d9fa06a9e3b3cdb874671e51.s3tc.ctex"]
+dest_files=["res://.godot/imported/yr_fabric.png-dba91d36d9fa06a9e3b3cdb874671e51.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

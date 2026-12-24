@@ -3,21 +3,20 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://djr3a1gp1o1j5"
-path.s3tc="res://.godot/imported/eb_concrete_pole.png-49015bd2cf51a23fd755cf283c01828c.s3tc.ctex"
+path="res://.godot/imported/eb_concrete_pole.png-49015bd2cf51a23fd755cf283c01828c.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 generator_parameters={}
 
 [deps]
 
 source_file="res://locations/east_bridge/textures/eb_concrete_pole.png"
-dest_files=["res://.godot/imported/eb_concrete_pole.png-49015bd2cf51a23fd755cf283c01828c.s3tc.ctex"]
+dest_files=["res://.godot/imported/eb_concrete_pole.png-49015bd2cf51a23fd755cf283c01828c.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

@@ -3,20 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dccd1crq21cpb"
-path.s3tc="res://.godot/imported/garage_wall.png-c235ac1684f851265aaca6110a7c8703.s3tc.ctex"
+path="res://.godot/imported/garage_wall.png-c235ac1684f851265aaca6110a7c8703.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://locations/east_bridge/textures/garage_wall.png"
-dest_files=["res://.godot/imported/garage_wall.png-c235ac1684f851265aaca6110a7c8703.s3tc.ctex"]
+dest_files=["res://.godot/imported/garage_wall.png-c235ac1684f851265aaca6110a7c8703.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

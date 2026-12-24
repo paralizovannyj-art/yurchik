@@ -6,7 +6,8 @@
 resource_name = "kt_backsplash"
 specular_mode = 2
 albedo_texture = ExtResource("1_tex")
-uv1_scale = Vector3(0.833, 1.667, 0.833)
-uv1_offset = Vector3(0, 0.7833, 0.0417)
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+uv1_offset = Vector3(0, -0.215, 0.025)
 uv1_triplanar = true
 uv1_triplanar_sharpness = 8.0
+texture_filter = 2

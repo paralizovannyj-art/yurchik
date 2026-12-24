@@ -3,21 +3,20 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dr5glpv2crq2"
-path.s3tc="res://.godot/imported/eb_deck.png-977128c1ae3b9da02533be62cd9db000.s3tc.ctex"
+path="res://.godot/imported/eb_deck.png-977128c1ae3b9da02533be62cd9db000.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 generator_parameters={}
 
 [deps]
 
 source_file="res://locations/east_bridge/textures/eb_deck.png"
-dest_files=["res://.godot/imported/eb_deck.png-977128c1ae3b9da02533be62cd9db000.s3tc.ctex"]
+dest_files=["res://.godot/imported/eb_deck.png-977128c1ae3b9da02533be62cd9db000.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

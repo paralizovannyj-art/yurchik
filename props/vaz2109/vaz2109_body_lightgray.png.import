@@ -3,20 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c3u4qp57868lh"
-path.s3tc="res://.godot/imported/vaz2109_body_lightgray.png-5c4c6c29a3ebc688952cba33fe15e973.s3tc.ctex"
+path="res://.godot/imported/vaz2109_body_lightgray.png-5c4c6c29a3ebc688952cba33fe15e973.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://props/vaz2109/vaz2109_body_lightgray.png"
-dest_files=["res://.godot/imported/vaz2109_body_lightgray.png-5c4c6c29a3ebc688952cba33fe15e973.s3tc.ctex"]
+dest_files=["res://.godot/imported/vaz2109_body_lightgray.png-5c4c6c29a3ebc688952cba33fe15e973.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

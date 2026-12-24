@@ -36,6 +36,7 @@ fog_depth_end = 70.0
 specular_mode = 2
 albedo_color = Color(0.85, 0.85, 0.85, 1)
 albedo_texture = ExtResource("1_gx0ie")
+texture_filter = 2
 uv1_scale = Vector3(0.2, 0.2, 0.2)
 uv1_triplanar = true
 uv1_world_triplanar = true
@@ -50,6 +51,7 @@ size = Vector3(80, 0.2, 80)
 specular_mode = 2
 albedo_color = Color(1, 0.97, 0.9, 1)
 albedo_texture = ExtResource("1_gx0ie")
+texture_filter = 2
 uv1_scale = Vector3(0.2, 0.2, 0.2)
 uv1_triplanar = true
 uv1_world_triplanar = true
@@ -82,6 +84,7 @@ size = Vector3(0.4, 4, 80)
 specular_mode = 2
 albedo_color = Color(1, 0.75, 0.45, 1)
 albedo_texture = ExtResource("1_gx0ie")
+texture_filter = 2
 uv1_scale = Vector3(0.2, 0.2, 0.2)
 uv1_triplanar = true
 uv1_world_triplanar = true
@@ -324,6 +327,7 @@ size = Vector3(2, 2.4, 3)
 specular_mode = 2
 albedo_color = Color(0.6, 0.85, 1, 1)
 albedo_texture = ExtResource("1_gx0ie")
+texture_filter = 2
 uv1_scale = Vector3(0.2, 0.2, 0.2)
 uv1_triplanar = true
 uv1_world_triplanar = true
@@ -368,6 +372,7 @@ size = Vector3(3, 2, 3)
 specular_mode = 2
 albedo_color = Color(0.7, 1, 0.6, 1)
 albedo_texture = ExtResource("1_gx0ie")
+texture_filter = 2
 uv1_scale = Vector3(0.2, 0.2, 0.2)
 uv1_triplanar = true
 uv1_world_triplanar = true
@@ -583,6 +588,7 @@ size = Vector3(0.4, 0.15, 0.4)
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_82v8w"]
 resource_name = "Yur3Body"
 albedo_texture = ExtResource("3_rmv85")
+texture_filter = 2
 roughness = 0.9
 metadata/_gltf_primary_texture_coord = 0
 
@@ -593,6 +599,7 @@ alpha_scissor_threshold = 0.5
 alpha_antialiasing_mode = 0
 cull_mode = 2
 albedo_texture = ExtResource("3_rmv85")
+texture_filter = 2
 roughness = 0.9
 metadata/_gltf_primary_texture_coord = 0
 
@@ -22041,6 +22048,7 @@ _data = {
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2a28i"]
 resource_name = "SergeyMat"
 albedo_texture = ExtResource("5_7wkpl")
+texture_filter = 2
 roughness = 0.9
 metadata/_gltf_primary_texture_coord = 0
 
@@ -23874,6 +23882,7 @@ _data = {
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mfu0v"]
 resource_name = "HyugaFur"
 albedo_texture = ExtResource("9_0867q")
+texture_filter = 2
 roughness = 0.9
 metadata/_gltf_primary_texture_coord = 0
 
@@ -23884,6 +23893,7 @@ alpha_scissor_threshold = 0.5
 alpha_antialiasing_mode = 0
 cull_mode = 2
 albedo_texture = ExtResource("9_0867q")
+texture_filter = 2
 roughness = 0.9
 metadata/_gltf_primary_texture_coord = 0
 
@@ -25676,6 +25686,7 @@ _data = {
 resource_name = "Vaz2109Paint"
 cull_mode = 2
 albedo_texture = ExtResource("11_lgm6e")
+texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_01w37"]
@@ -25716,6 +25727,7 @@ shadow_mesh = SubResource("ArrayMesh_01w37")
 resource_name = "Vaz2109Parts"
 cull_mode = 2
 albedo_texture = ExtResource("12_yfjkr")
+texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_i3usc"]
@@ -26086,6 +26098,7 @@ shadow_mesh = SubResource("ArrayMesh_l1rim")
 resource_name = "KamazParts"
 cull_mode = 2
 albedo_texture = ExtResource("14_v43y2")
+texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_uh8d5"]
@@ -26160,6 +26173,7 @@ shadow_mesh = SubResource("ArrayMesh_04p5k")
 resource_name = "KamazCab"
 cull_mode = 2
 albedo_texture = ExtResource("15_v7kp8")
+texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_jct4c"]
@@ -26626,12 +26640,14 @@ shadow_mesh = SubResource("ArrayMesh_076lq")
 resource_name = "KamazContainer"
 cull_mode = 2
 albedo_texture = ExtResource("16_5flgk")
+texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x806n"]
 resource_name = "KamazContainerIn"
 cull_mode = 2
 albedo_texture = ExtResource("17_luxfq")
+texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_x3372"]

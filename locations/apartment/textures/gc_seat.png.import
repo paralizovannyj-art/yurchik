@@ -3,20 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://drq8f78qvlr17"
-path.s3tc="res://.godot/imported/gc_seat.png-05f1f070ec20438c6c56654fab2e039f.s3tc.ctex"
+path="res://.godot/imported/gc_seat.png-05f1f070ec20438c6c56654fab2e039f.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://locations/apartment/textures/gc_seat.png"
-dest_files=["res://.godot/imported/gc_seat.png-05f1f070ec20438c6c56654fab2e039f.s3tc.ctex"]
+dest_files=["res://.godot/imported/gc_seat.png-05f1f070ec20438c6c56654fab2e039f.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

@@ -3,20 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d3jh3pcac1ion"
-path.s3tc="res://.godot/imported/eb_girder.png-308ea21910b2daa5e0e94c258ca35738.s3tc.ctex"
+path="res://.godot/imported/eb_girder.png-308ea21910b2daa5e0e94c258ca35738.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://locations/east_bridge/textures/eb_girder.png"
-dest_files=["res://.godot/imported/eb_girder.png-308ea21910b2daa5e0e94c258ca35738.s3tc.ctex"]
+dest_files=["res://.godot/imported/eb_girder.png-308ea21910b2daa5e0e94c258ca35738.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

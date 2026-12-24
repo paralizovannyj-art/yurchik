@@ -3,21 +3,20 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ba0fkujarcmgm"
-path.s3tc="res://.godot/imported/rw_pvc.png-bedddbf2e6560ba7ae5c2b507a8b1b7d.s3tc.ctex"
+path="res://.godot/imported/rw_pvc.png-bedddbf2e6560ba7ae5c2b507a8b1b7d.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 generator_parameters={}
 
 [deps]
 
 source_file="res://locations/apartment/textures/rw_pvc.png"
-dest_files=["res://.godot/imported/rw_pvc.png-bedddbf2e6560ba7ae5c2b507a8b1b7d.s3tc.ctex"]
+dest_files=["res://.godot/imported/rw_pvc.png-bedddbf2e6560ba7ae5c2b507a8b1b7d.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

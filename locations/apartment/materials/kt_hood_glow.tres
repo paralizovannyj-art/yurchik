@@ -10,3 +10,4 @@ shading_mode = 0
 albedo_color = Color(0.95, 0.64, 0.34, 1)
 albedo_texture = ExtResource("1_tex")
 disable_receive_shadows = true
+texture_filter = 2

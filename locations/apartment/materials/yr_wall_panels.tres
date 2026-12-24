@@ -6,7 +6,8 @@
 resource_name = "yr_wall_panels"
 specular_mode = 2
 albedo_texture = ExtResource("1_s2647")
-uv1_scale = Vector3(0.23923, 0.37037, 0.23923)
-uv1_offset = Vector3(0.49640778, -0.5000005, -0.3708065)
+uv1_scale = Vector3(0.25, 0.25, 0.25)
+uv1_offset = Vector3(0.518756, -0.337501, -0.3875)
 uv1_triplanar = true
 uv1_triplanar_sharpness = 8.0
+texture_filter = 2

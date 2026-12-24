@@ -3,20 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://hc1b78dsdu3p"
-path.s3tc="res://.godot/imported/bt_fixtures.png-9d92927a86609630ab1edca3b3cc7e8b.s3tc.ctex"
+path="res://.godot/imported/bt_fixtures.png-9d92927a86609630ab1edca3b3cc7e8b.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://locations/apartment/textures/bt_fixtures.png"
-dest_files=["res://.godot/imported/bt_fixtures.png-9d92927a86609630ab1edca3b3cc7e8b.s3tc.ctex"]
+dest_files=["res://.godot/imported/bt_fixtures.png-9d92927a86609630ab1edca3b3cc7e8b.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

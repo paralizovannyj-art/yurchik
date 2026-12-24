@@ -3,20 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c24oqilnbpudd"
-path.s3tc="res://.godot/imported/gc_back.png-396ca7afa3393e25365ac16e7788d157.s3tc.ctex"
+path="res://.godot/imported/gc_back.png-396ca7afa3393e25365ac16e7788d157.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://locations/apartment/textures/gc_back.png"
-dest_files=["res://.godot/imported/gc_back.png-396ca7afa3393e25365ac16e7788d157.s3tc.ctex"]
+dest_files=["res://.godot/imported/gc_back.png-396ca7afa3393e25365ac16e7788d157.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

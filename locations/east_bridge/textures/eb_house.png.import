@@ -3,21 +3,20 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d1usw6ekd3e4e"
-path.s3tc="res://.godot/imported/eb_house.png-354576563aa8bdf49dd911baab1da664.s3tc.ctex"
+path="res://.godot/imported/eb_house.png-354576563aa8bdf49dd911baab1da664.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 generator_parameters={}
 
 [deps]
 
 source_file="res://locations/east_bridge/textures/eb_house.png"
-dest_files=["res://.godot/imported/eb_house.png-354576563aa8bdf49dd911baab1da664.s3tc.ctex"]
+dest_files=["res://.godot/imported/eb_house.png-354576563aa8bdf49dd911baab1da664.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

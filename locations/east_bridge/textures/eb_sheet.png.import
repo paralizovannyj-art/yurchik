@@ -3,20 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c15d4cadl2cid"
-path.s3tc="res://.godot/imported/eb_sheet.png-606c36b5dafc209b085e636b18a4539f.s3tc.ctex"
+path="res://.godot/imported/eb_sheet.png-606c36b5dafc209b085e636b18a4539f.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://locations/east_bridge/textures/eb_sheet.png"
-dest_files=["res://.godot/imported/eb_sheet.png-606c36b5dafc209b085e636b18a4539f.s3tc.ctex"]
+dest_files=["res://.godot/imported/eb_sheet.png-606c36b5dafc209b085e636b18a4539f.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

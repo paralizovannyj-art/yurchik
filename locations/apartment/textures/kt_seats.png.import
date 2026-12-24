@@ -3,20 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bv0utxfox6aby"
-path.s3tc="res://.godot/imported/kt_seats.png-f2d2bf3a68d4c1571496d907cdc317d7.s3tc.ctex"
+path="res://.godot/imported/kt_seats.png-f2d2bf3a68d4c1571496d907cdc317d7.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://locations/apartment/textures/kt_seats.png"
-dest_files=["res://.godot/imported/kt_seats.png-f2d2bf3a68d4c1571496d907cdc317d7.s3tc.ctex"]
+dest_files=["res://.godot/imported/kt_seats.png-f2d2bf3a68d4c1571496d907cdc317d7.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

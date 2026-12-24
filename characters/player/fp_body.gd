@@ -268,7 +268,7 @@ func _ps2_materials(mi: MeshInstance3D) -> void:
 		m.metallic_specular = 0.0
 		m.roughness = 1.0
 		m.specular_mode = BaseMaterial3D.SPECULAR_DISABLED
-		m.texture_filter = BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
+		m.texture_filter = BaseMaterial3D.TEXTURE_FILTER_NEAREST_WITH_MIPMAPS
 		# двусторонняя ткань: смотришь вниз на ходу — под подолом куртки видна
 		# подкладка, а не дыра насквозь
 		m.cull_mode = BaseMaterial3D.CULL_DISABLED

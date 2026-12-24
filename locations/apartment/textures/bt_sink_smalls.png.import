@@ -3,20 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bown7q4nt4fxb"
-path.s3tc="res://.godot/imported/bt_sink_smalls.png-5b2687bb09e2d2f073334e56b34a0089.s3tc.ctex"
+path="res://.godot/imported/bt_sink_smalls.png-5b2687bb09e2d2f073334e56b34a0089.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://locations/apartment/textures/bt_sink_smalls.png"
-dest_files=["res://.godot/imported/bt_sink_smalls.png-5b2687bb09e2d2f073334e56b34a0089.s3tc.ctex"]
+dest_files=["res://.godot/imported/bt_sink_smalls.png-5b2687bb09e2d2f073334e56b34a0089.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

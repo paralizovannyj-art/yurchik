@@ -1,6 +1,6 @@
 [gd_resource type="StandardMaterial3D" format=3 uid="uid://2yarm40sap4o"]
 
-[ext_resource type="Texture2D" uid="uid://dkm6rsa8qmt1l" path="res://locations/apartment/textures/ap_wall.png" id="1_obny6"]
+[ext_resource type="Texture2D" uid="uid://b4vieit0870gx" path="res://locations/apartment/textures/T_Wall_HallStone_256_A.png" id="1_obny6"]
 
 [resource]
 resource_name = "ap_wall"
@@ -10,3 +10,4 @@ uv1_scale = Vector3(0.5, 0.5, 0.5)
 uv1_triplanar = true
 uv1_triplanar_sharpness = 8.0
 uv1_world_triplanar = true
+texture_filter = 2

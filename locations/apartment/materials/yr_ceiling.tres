@@ -6,7 +6,8 @@
 resource_name = "yr_ceiling"
 specular_mode = 2
 albedo_texture = ExtResource("1_fm5d8")
-uv1_scale = Vector3(0.625, 0.625, 0.625)
-uv1_offset = Vector3(-5.21875, 1.71875, -0.51562)
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+uv1_offset = Vector3(-4.175, 1.375, -0.412496)
 uv1_triplanar = true
 uv1_triplanar_sharpness = 8.0
+texture_filter = 2

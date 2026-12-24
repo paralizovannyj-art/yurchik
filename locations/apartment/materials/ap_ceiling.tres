@@ -1,6 +1,6 @@
 [gd_resource type="StandardMaterial3D" format=3 uid="uid://ce7l86kyl8feb"]
 
-[ext_resource type="Texture2D" uid="uid://6mr0qigx26hx" path="res://locations/apartment/textures/ap_ceiling.png" id="1_57g43"]
+[ext_resource type="Texture2D" uid="uid://bsen8e1nrvgr3" path="res://locations/apartment/textures/T_Ceiling_PlasterBlue_256_A.png" id="1_57g43"]
 
 [resource]
 resource_name = "ap_ceiling"
@@ -10,3 +10,4 @@ uv1_scale = Vector3(0.5, 0.5, 0.5)
 uv1_triplanar = true
 uv1_triplanar_sharpness = 8.0
 uv1_world_triplanar = true
+texture_filter = 2

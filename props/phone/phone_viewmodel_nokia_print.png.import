@@ -3,10 +3,9 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://chx7tn28cat85"
-path.s3tc="res://.godot/imported/phone_viewmodel_nokia_print.png-badc4a539bf8892fab298ce0c69123a5.s3tc.ctex"
+path="res://.godot/imported/phone_viewmodel_nokia_print.png-badc4a539bf8892fab298ce0c69123a5.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 generator_parameters={
 "md5": "86250b6ee927cb985fa868f48cbb73a1"
@@ -15,11 +14,11 @@ generator_parameters={
 [deps]
 
 source_file="res://props/phone/phone_viewmodel_nokia_print.png"
-dest_files=["res://.godot/imported/phone_viewmodel_nokia_print.png-badc4a539bf8892fab298ce0c69123a5.s3tc.ctex"]
+dest_files=["res://.godot/imported/phone_viewmodel_nokia_print.png-badc4a539bf8892fab298ce0c69123a5.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

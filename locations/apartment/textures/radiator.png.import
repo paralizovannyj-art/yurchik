@@ -3,20 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bl4ajbtv52a6n"
-path.s3tc="res://.godot/imported/radiator.png-da3eab1d656ce65bc97c77c0b034ed1b.s3tc.ctex"
+path="res://.godot/imported/radiator.png-da3eab1d656ce65bc97c77c0b034ed1b.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://locations/apartment/textures/radiator.png"
-dest_files=["res://.godot/imported/radiator.png-da3eab1d656ce65bc97c77c0b034ed1b.s3tc.ctex"]
+dest_files=["res://.godot/imported/radiator.png-da3eab1d656ce65bc97c77c0b034ed1b.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

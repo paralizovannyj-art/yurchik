@@ -3,20 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://blg26j0f1gvch"
-path.s3tc="res://.godot/imported/bt_towel_green.png-c8a9c4b8e4d19a175233ff0d762178d5.s3tc.ctex"
+path="res://.godot/imported/bt_towel_green.png-c8a9c4b8e4d19a175233ff0d762178d5.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://locations/apartment/textures/bt_towel_green.png"
-dest_files=["res://.godot/imported/bt_towel_green.png-c8a9c4b8e4d19a175233ff0d762178d5.s3tc.ctex"]
+dest_files=["res://.godot/imported/bt_towel_green.png-c8a9c4b8e4d19a175233ff0d762178d5.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

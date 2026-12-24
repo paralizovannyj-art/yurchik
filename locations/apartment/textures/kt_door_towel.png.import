@@ -3,20 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://coo8c8ldv6ec2"
-path.s3tc="res://.godot/imported/kt_door_towel.png-e0d095c6edcd09bfde4b5f91be0507ec.s3tc.ctex"
+path="res://.godot/imported/kt_door_towel.png-e0d095c6edcd09bfde4b5f91be0507ec.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://locations/apartment/textures/kt_door_towel.png"
-dest_files=["res://.godot/imported/kt_door_towel.png-e0d095c6edcd09bfde4b5f91be0507ec.s3tc.ctex"]
+dest_files=["res://.godot/imported/kt_door_towel.png-e0d095c6edcd09bfde4b5f91be0507ec.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

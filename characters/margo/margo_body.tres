@@ -9,3 +9,4 @@ albedo_texture = ExtResource("1_tex")
 metallic_specular = 0.0
 roughness = 1.0
 specular_mode = 2
+texture_filter = 2

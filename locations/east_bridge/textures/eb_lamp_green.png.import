@@ -3,21 +3,20 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://duj1fm2qh16ow"
-path.s3tc="res://.godot/imported/eb_lamp_green.png-ae2d718561c5929065720070a34442c9.s3tc.ctex"
+path="res://.godot/imported/eb_lamp_green.png-ae2d718561c5929065720070a34442c9.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 generator_parameters={}
 
 [deps]
 
 source_file="res://locations/east_bridge/textures/eb_lamp_green.png"
-dest_files=["res://.godot/imported/eb_lamp_green.png-ae2d718561c5929065720070a34442c9.s3tc.ctex"]
+dest_files=["res://.godot/imported/eb_lamp_green.png-ae2d718561c5929065720070a34442c9.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

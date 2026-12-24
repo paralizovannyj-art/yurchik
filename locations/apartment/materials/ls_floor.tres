@@ -6,8 +6,9 @@
 resource_name = "ls_floor"
 specular_mode = 2
 albedo_texture = ExtResource("1")
-uv1_scale = Vector3(1, 1, 1)
+uv1_scale = Vector3(0.5, 0.5, 0.5)
 uv1_offset = Vector3(0, 0, 0)
 uv1_triplanar = true
 uv1_triplanar_sharpness = 8.0
 uv1_world_triplanar = true
+texture_filter = 2

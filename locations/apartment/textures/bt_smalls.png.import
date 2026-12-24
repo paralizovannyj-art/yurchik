@@ -3,21 +3,20 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cis6ymowdaq7u"
-path.s3tc="res://.godot/imported/bt_smalls.png-c5d5eaaf14153383b162a96447e855a1.s3tc.ctex"
+path="res://.godot/imported/bt_smalls.png-c5d5eaaf14153383b162a96447e855a1.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 generator_parameters={}
 
 [deps]
 
 source_file="res://locations/apartment/textures/bt_smalls.png"
-dest_files=["res://.godot/imported/bt_smalls.png-c5d5eaaf14153383b162a96447e855a1.s3tc.ctex"]
+dest_files=["res://.godot/imported/bt_smalls.png-c5d5eaaf14153383b162a96447e855a1.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

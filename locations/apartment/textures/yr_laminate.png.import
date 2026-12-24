@@ -3,21 +3,20 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://s1w47fn3wh3l"
-path.s3tc="res://.godot/imported/yr_laminate.png-daaa04e52758a4a7902e0281b64dacf6.s3tc.ctex"
+path="res://.godot/imported/yr_laminate.png-daaa04e52758a4a7902e0281b64dacf6.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 generator_parameters={}
 
 [deps]
 
 source_file="res://locations/apartment/textures/yr_laminate.png"
-dest_files=["res://.godot/imported/yr_laminate.png-daaa04e52758a4a7902e0281b64dacf6.s3tc.ctex"]
+dest_files=["res://.godot/imported/yr_laminate.png-daaa04e52758a4a7902e0281b64dacf6.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

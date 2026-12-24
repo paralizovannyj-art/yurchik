@@ -7,7 +7,7 @@ shader_type spatial;
 render_mode cull_disabled, specular_disabled;
 
 uniform vec4 albedo : source_color = vec4(1.0);
-uniform sampler2D albedo_texture : source_color, filter_linear_mipmap, repeat_enable;
+uniform sampler2D albedo_texture : source_color, filter_nearest_mipmap, repeat_enable;
 uniform bool use_texture = false;
 uniform sampler2D screen_texture : source_color, filter_linear;
 uniform bool screen = false;

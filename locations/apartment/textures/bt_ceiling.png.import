@@ -3,20 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://odjwhc01pf83"
-path.s3tc="res://.godot/imported/bt_ceiling.png-c062ad31c3a256e1733663cf5b6fea9b.s3tc.ctex"
+path="res://.godot/imported/bt_ceiling.png-c062ad31c3a256e1733663cf5b6fea9b.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://locations/apartment/textures/bt_ceiling.png"
-dest_files=["res://.godot/imported/bt_ceiling.png-c062ad31c3a256e1733663cf5b6fea9b.s3tc.ctex"]
+dest_files=["res://.godot/imported/bt_ceiling.png-c062ad31c3a256e1733663cf5b6fea9b.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

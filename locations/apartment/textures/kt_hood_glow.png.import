@@ -3,20 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cl3njfddj3idc"
-path.s3tc="res://.godot/imported/kt_hood_glow.png-2f0747f1d91705580b8f1e85e3a63669.s3tc.ctex"
+path="res://.godot/imported/kt_hood_glow.png-2f0747f1d91705580b8f1e85e3a63669.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://locations/apartment/textures/kt_hood_glow.png"
-dest_files=["res://.godot/imported/kt_hood_glow.png-2f0747f1d91705580b8f1e85e3a63669.s3tc.ctex"]
+dest_files=["res://.godot/imported/kt_hood_glow.png-2f0747f1d91705580b8f1e85e3a63669.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

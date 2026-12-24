@@ -3,20 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ba2x1kh3cihtf"
-path.s3tc="res://.godot/imported/eb_pier.png-0c24609961433a69d7c20cd8efe8a93e.s3tc.ctex"
+path="res://.godot/imported/eb_pier.png-0c24609961433a69d7c20cd8efe8a93e.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://locations/east_bridge/textures/eb_pier.png"
-dest_files=["res://.godot/imported/eb_pier.png-0c24609961433a69d7c20cd8efe8a93e.s3tc.ctex"]
+dest_files=["res://.godot/imported/eb_pier.png-0c24609961433a69d7c20cd8efe8a93e.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

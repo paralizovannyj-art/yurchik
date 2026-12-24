@@ -3,10 +3,9 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dtx0p381u1xfb"
-path.s3tc="res://.godot/imported/phone_viewmodel_yurchik_hand.png-d379cd0a8515d83f2e4cd1bd24881794.s3tc.ctex"
+path="res://.godot/imported/phone_viewmodel_yurchik_hand.png-d379cd0a8515d83f2e4cd1bd24881794.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 generator_parameters={
 "md5": "0f0be3aa4c57f9bb343d53425fa21c94"
@@ -15,11 +14,11 @@ generator_parameters={
 [deps]
 
 source_file="res://props/phone/phone_viewmodel_yurchik_hand.png"
-dest_files=["res://.godot/imported/phone_viewmodel_yurchik_hand.png-d379cd0a8515d83f2e4cd1bd24881794.s3tc.ctex"]
+dest_files=["res://.godot/imported/phone_viewmodel_yurchik_hand.png-d379cd0a8515d83f2e4cd1bd24881794.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7

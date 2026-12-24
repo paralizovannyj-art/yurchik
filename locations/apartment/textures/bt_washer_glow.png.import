@@ -3,20 +3,19 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cebkqilnf666h"
-path.s3tc="res://.godot/imported/bt_washer_glow.png-ba75d6f2b55acae5117fbccd4843e34a.s3tc.ctex"
+path="res://.godot/imported/bt_washer_glow.png-ba75d6f2b55acae5117fbccd4843e34a.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
-"vram_texture": true
+"vram_texture": false
 }
 
 [deps]
 
 source_file="res://locations/apartment/textures/bt_washer_glow.png"
-dest_files=["res://.godot/imported/bt_washer_glow.png-ba75d6f2b55acae5117fbccd4843e34a.s3tc.ctex"]
+dest_files=["res://.godot/imported/bt_washer_glow.png-ba75d6f2b55acae5117fbccd4843e34a.ctex"]
 
 [params]
 
-compress/mode=2
+compress/mode=0
 compress/high_quality=false
 compress/high_quality_mode=0
 compress/lossy_quality=0.7
