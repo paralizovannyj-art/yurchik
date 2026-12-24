@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" uid="uid://bjym2uud4awh2" path="res://locations/apartment/textures/T_Fabric_Blanket_256_A.png" id="1_tex"]
+
+[resource]
+resource_name = "M_Fabric_Blanket"
+albedo_texture = ExtResource("1_tex")
+roughness = 0.9
+texture_filter = 2
