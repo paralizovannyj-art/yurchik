@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://world/step_worn.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://locations/apartment/textures/T_Stair_Concrete_256_A.png" id="2"]
+
+[resource]
+resource_name = "M_Stair_StepsUp"
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/tex = ExtResource("2")
+shader_parameter/dirt = 0.8
+shader_parameter/nose = -1.0
+shader_parameter/side = Vector2(-3.35, -1.95)

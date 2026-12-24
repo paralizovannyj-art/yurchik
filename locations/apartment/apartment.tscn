@@ -172,14 +172,23 @@
 [ext_resource type="PackedScene" uid="uid://d1prhuouitark" path="res://locations/apartment/models/bt_ss_gel.gltf" id="210_eh8pe"]
 [ext_resource type="PackedScene" uid="uid://ry6nkpbtjv6y" path="res://locations/apartment/models/bt_ss_brush_wood.gltf" id="211_rwdth"]
 [ext_resource type="PackedScene" uid="uid://ch2ajbynwn3hc" path="res://locations/apartment/models/bt_ss_tube_mini.gltf" id="212_qlr56"]
-[ext_resource type="Material" path="res://locations/apartment/materials/ls_floor.tres" id="214_5trja"]
+[ext_resource type="Material" path="res://locations/apartment/materials/M_Stair_Floor.tres" id="214_5trja"]
 [ext_resource type="PackedScene" uid="uid://rei07d2oerat" path="res://locations/apartment/models/bt_ss_colgate.gltf" id="215_2avgk"]
-[ext_resource type="Material" path="res://locations/apartment/materials/ls_concrete.tres" id="215_4dfpm"]
+[ext_resource type="Material" path="res://locations/apartment/materials/M_Stair_StepsUp.tres" id="stair_up"]
+[ext_resource type="Material" path="res://locations/apartment/materials/M_Stair_StepsDown.tres" id="stair_down"]
+[ext_resource type="Material" path="res://locations/apartment/materials/M_Stair_HalfLanding.tres" id="stair_half"]
+[ext_resource type="Texture2D" path="res://world/decals/DEC_Leak_01_128.png" id="dec_leak_01"]
+[ext_resource type="Texture2D" path="res://world/decals/DEC_Leak_02_128.png" id="dec_leak_02"]
+[ext_resource type="Texture2D" path="res://world/decals/DEC_Mold_01_128.png" id="dec_mold_01"]
+[ext_resource type="Texture2D" path="res://world/decals/DEC_Mold_02_128.png" id="dec_mold_02"]
+[ext_resource type="Texture2D" path="res://world/decals/DEC_Chip_01_128.png" id="dec_chip_01"]
+[ext_resource type="Texture2D" path="res://world/decals/DEC_Chip_02_128.png" id="dec_chip_02"]
+[ext_resource type="Texture2D" path="res://world/decals/DEC_Grime_01_128.png" id="dec_grime_01"]
 [ext_resource type="PackedScene" uid="uid://dqc5105qitbnd" path="res://locations/apartment/models/bt_ss_lacalut.gltf" id="216_5lnr0"]
-[ext_resource type="Material" path="res://locations/apartment/materials/ls_wall.tres" id="216_k1efv"]
+[ext_resource type="Material" path="res://locations/apartment/materials/M_Stair_Wall.tres" id="216_k1efv"]
 [ext_resource type="PackedScene" uid="uid://bxy67ixipv8lt" path="res://locations/apartment/models/bt_ws_box_blue.gltf" id="216_qgi1m"]
 [ext_resource type="PackedScene" uid="uid://bpyujp1ecsl5q" path="res://locations/apartment/models/bt_ws_bag.gltf" id="217_6uceg"]
-[ext_resource type="Material" path="res://locations/apartment/materials/ls_ceiling.tres" id="217_k26vr"]
+[ext_resource type="Material" path="res://locations/apartment/materials/M_Stair_Ceiling.tres" id="217_k26vr"]
 [ext_resource type="PackedScene" uid="uid://74b0q2qgarhl" path="res://locations/apartment/models/bt_ss_stick.gltf" id="217_tu4bc"]
 [ext_resource type="PackedScene" uid="uid://dh02ncuc61cv0" path="res://locations/apartment/models/landing_railing.gltf" id="218_sys7w"]
 [ext_resource type="PackedScene" uid="uid://dts2lkbww67eq" path="res://locations/apartment/models/bt_ws_candle.gltf" id="219_gyxxx"]
@@ -2297,7 +2306,7 @@ use_collision = true
 
 [node name="Body" type="CSGBox3D" parent="Landing/Structure/Floors/Floor_HalfLandingDown" unique_id=57162921]
 size = Vector3(1.3500001, 0.19999981, 1.3)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_half")
 
 [node name="Floor_HalfLandingUp" type="CSGCombiner3D" parent="Landing/Structure/Floors" unique_id=1076074367]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.725, 9.700001, -1.9499999)
@@ -2305,7 +2314,7 @@ use_collision = true
 
 [node name="Body" type="CSGBox3D" parent="Landing/Structure/Floors/Floor_HalfLandingUp" unique_id=40903598]
 size = Vector3(1.3500001, 0.19999981, 2.8)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_half")
 
 [node name="Walls" type="Node3D" parent="Landing/Structure" unique_id=276848213]
 
@@ -2379,47 +2388,47 @@ use_collision = true
 [node name="Step1" type="CSGBox3D" parent="Landing/Structure/Stairs/Stairs_Down" unique_id=1691404262]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 8.019444, -1.2)
 size = Vector3(0.3, 0.45, 1.3)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_down")
 
 [node name="Step2" type="CSGBox3D" parent="Landing/Structure/Stairs/Stairs_Down" unique_id=857051952]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 7.8638887, -1.2)
 size = Vector3(0.3, 0.45, 1.3)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_down")
 
 [node name="Step3" type="CSGBox3D" parent="Landing/Structure/Stairs/Stairs_Down" unique_id=1482804099]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1, 7.7083335, -1.2)
 size = Vector3(0.3, 0.45, 1.3)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_down")
 
 [node name="Step4" type="CSGBox3D" parent="Landing/Structure/Stairs/Stairs_Down" unique_id=1057424120]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4, 7.552778, -1.2)
 size = Vector3(0.3, 0.45, 1.3)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_down")
 
 [node name="Step5" type="CSGBox3D" parent="Landing/Structure/Stairs/Stairs_Down" unique_id=1588252770]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7, 7.397222, -1.2)
 size = Vector3(0.3, 0.45, 1.3)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_down")
 
 [node name="Step6" type="CSGBox3D" parent="Landing/Structure/Stairs/Stairs_Down" unique_id=1814188804]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 7.241667, -1.2)
 size = Vector3(0.3, 0.45, 1.3)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_down")
 
 [node name="Step7" type="CSGBox3D" parent="Landing/Structure/Stairs/Stairs_Down" unique_id=1507746276]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3, 7.086111, -1.2)
 size = Vector3(0.3, 0.45, 1.3)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_down")
 
 [node name="Step8" type="CSGBox3D" parent="Landing/Structure/Stairs/Stairs_Down" unique_id=767156042]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6, 6.9305553, -1.2)
 size = Vector3(0.3, 0.45, 1.3)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_down")
 
 [node name="Step9" type="CSGBox3D" parent="Landing/Structure/Stairs/Stairs_Down" unique_id=229429733]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9, 6.775, -1.2)
 size = Vector3(0.3, 0.45, 1.3)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_down")
 
 [node name="Stairs_Up" type="CSGCombiner3D" parent="Landing/Structure/Stairs" unique_id=736498965]
 use_collision = true
@@ -2427,47 +2436,47 @@ use_collision = true
 [node name="Step1" type="CSGBox3D" parent="Landing/Structure/Stairs/Stairs_Up" unique_id=506088984]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 8.330556, -2.65)
 size = Vector3(0.3, 0.45, 1.4)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_up")
 
 [node name="Step2" type="CSGBox3D" parent="Landing/Structure/Stairs/Stairs_Up" unique_id=1168440728]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 8.486111, -2.65)
 size = Vector3(0.3, 0.45, 1.4)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_up")
 
 [node name="Step3" type="CSGBox3D" parent="Landing/Structure/Stairs/Stairs_Up" unique_id=1256246868]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1, 8.641666, -2.65)
 size = Vector3(0.3, 0.45, 1.4)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_up")
 
 [node name="Step4" type="CSGBox3D" parent="Landing/Structure/Stairs/Stairs_Up" unique_id=344608436]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4, 8.797222, -2.65)
 size = Vector3(0.3, 0.45, 1.4)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_up")
 
 [node name="Step5" type="CSGBox3D" parent="Landing/Structure/Stairs/Stairs_Up" unique_id=1702830979]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7, 8.952778, -2.65)
 size = Vector3(0.3, 0.45, 1.4)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_up")
 
 [node name="Step6" type="CSGBox3D" parent="Landing/Structure/Stairs/Stairs_Up" unique_id=1498082008]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 9.108334, -2.65)
 size = Vector3(0.3, 0.45, 1.4)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_up")
 
 [node name="Step7" type="CSGBox3D" parent="Landing/Structure/Stairs/Stairs_Up" unique_id=404376007]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3, 9.263889, -2.65)
 size = Vector3(0.3, 0.45, 1.4)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_up")
 
 [node name="Step8" type="CSGBox3D" parent="Landing/Structure/Stairs/Stairs_Up" unique_id=616693898]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6, 9.419444, -2.65)
 size = Vector3(0.3, 0.45, 1.4)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_up")
 
 [node name="Step9" type="CSGBox3D" parent="Landing/Structure/Stairs/Stairs_Up" unique_id=546127058]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9, 9.575, -2.65)
 size = Vector3(0.3, 0.45, 1.4)
-material = ExtResource("215_4dfpm")
+material = ExtResource("stair_up")
 
 [node name="Doors" type="Node3D" parent="Landing" unique_id=410010514]
 
@@ -2501,6 +2510,105 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.45, 11.15, -1.95)
 [node name="LandingBulbGlass_nocol" parent="Landing/Props/Bulb/LandingBulb_nocol" parent_id_path=PackedInt32Array(1129231865, 1258882380) index="0" unique_id=1604867832]
 material_override = SubResource("StandardMaterial3D_jx2e7")
 cast_shadow = 0
+
+[node name="Decals" type="Node3D" parent="Landing"]
+
+[node name="LeakCorner" type="Decal" parent="Landing/Decals"]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -2.52, 10.66, -3.35)
+size = Vector3(1, 0.2, 1)
+texture_albedo = ExtResource("dec_leak_01")
+normal_fade = 0.6
+distance_fade_enabled = true
+distance_fade_begin = 15.0
+distance_fade_length = 4.0
+cull_mask = 1
+
+[node name="MoldCeiling" type="Decal" parent="Landing/Decals"]
+transform = Transform3D(0, 0, -1, 0, -1, 0, -1, 0, 0, -2.66, 11.15, -2.98)
+size = Vector3(1, 0.2, 1)
+texture_albedo = ExtResource("dec_mold_02")
+modulate = Color(0.75, 0.8, 0.7, 0.9)
+normal_fade = 0.6
+distance_fade_enabled = true
+distance_fade_begin = 15.0
+distance_fade_length = 4.0
+cull_mask = 1
+
+[node name="MoldCornerNorth" type="Decal" parent="Landing/Decals"]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -2.55, 8.68, -3.35)
+size = Vector3(1, 0.2, 1)
+texture_albedo = ExtResource("dec_mold_01")
+modulate = Color(0.75, 0.8, 0.7, 0.9)
+normal_fade = 0.6
+distance_fade_enabled = true
+distance_fade_begin = 15.0
+distance_fade_length = 4.0
+cull_mask = 1
+
+[node name="MoldCornerWest" type="Decal" parent="Landing/Decals"]
+transform = Transform3D(0, 1, 0, 0, 0, 1, 1, 0, 0, -3.04, 8.66, -3.02)
+size = Vector3(1, 0.2, 1)
+texture_albedo = ExtResource("dec_mold_02")
+modulate = Color(0.75, 0.8, 0.7, 0.9)
+normal_fade = 0.6
+distance_fade_enabled = true
+distance_fade_begin = 15.0
+distance_fade_length = 4.0
+cull_mask = 1
+
+[node name="LeakStairs" type="Decal" parent="Landing/Decals"]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.12, 10.66, -3.35)
+size = Vector3(1, 0.2, 1)
+texture_albedo = ExtResource("dec_leak_02")
+normal_fade = 0.6
+distance_fade_enabled = true
+distance_fade_begin = 15.0
+distance_fade_length = 4.0
+cull_mask = 1
+
+[node name="CrackStairs" type="Decal" parent="Landing/Decals"]
+transform = Transform3D(-1, 0, 0, 0, 0, -1, 0, -1, 0, 0.05, 10.45, -0.55)
+size = Vector3(1, 0.2, 1)
+sorting_offset = -1.0
+texture_albedo = ExtResource("dec_chip_01")
+normal_fade = 0.6
+distance_fade_enabled = true
+distance_fade_begin = 15.0
+distance_fade_length = 4.0
+cull_mask = 1
+
+[node name="ChipStairs" type="Decal" parent="Landing/Decals"]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.12, 9.35, -3.35)
+size = Vector3(1, 0.2, 1)
+sorting_offset = -1.0
+texture_albedo = ExtResource("dec_chip_02")
+normal_fade = 0.6
+distance_fade_enabled = true
+distance_fade_begin = 15.0
+distance_fade_length = 4.0
+cull_mask = 1
+
+[node name="GrimeDoor48" type="Decal" parent="Landing/Decals"]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.93, 9.38, -3.35)
+size = Vector3(1, 0.2, 1)
+texture_albedo = ExtResource("dec_grime_01")
+modulate = Color(1, 1, 1, 0.45)
+normal_fade = 0.6
+distance_fade_enabled = true
+distance_fade_begin = 15.0
+distance_fade_length = 4.0
+cull_mask = 1
+
+[node name="GrimeDoor47" type="Decal" parent="Landing/Decals"]
+transform = Transform3D(0, 1, 0, 0, 0, 1, 1, 0, 0, -3.04, 9.38, -1.72)
+size = Vector3(1, 0.2, 1)
+texture_albedo = ExtResource("dec_grime_01")
+modulate = Color(1, 1, 1, 0.45)
+normal_fade = 0.6
+distance_fade_enabled = true
+distance_fade_begin = 15.0
+distance_fade_length = 4.0
+cull_mask = 1
 
 [node name="Lights" type="Node3D" parent="Landing" unique_id=632656074]
 
