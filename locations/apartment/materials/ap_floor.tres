@@ -1,6 +1,6 @@
 [gd_resource type="StandardMaterial3D" format=3 uid="uid://vub0styk5p77"]
 
-[ext_resource type="Texture2D" uid="uid://i3mu8fk8i3rr" path="res://locations/apartment/textures/ap_laminate.png" id="1_6vjgt"]
+[ext_resource type="Texture2D" uid="uid://ck2wb2t3w6gbl" path="res://locations/apartment/textures/T_Floor_HallParquet_256_A.png" id="1_6vjgt"]
 
 [resource]
 resource_name = "ap_floor"
