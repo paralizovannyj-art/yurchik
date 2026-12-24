@@ -285,6 +285,7 @@
 [ext_resource type="PackedScene" uid="uid://croox3oqoauym" path="res://locations/apartment/models/speaker_right.gltf" id="yr_speaker_right"]
 [ext_resource type="PackedScene" uid="uid://bnesos10o64a6" path="res://locations/apartment/models/tablecloth.gltf" id="yr_tablecloth"]
 [ext_resource type="PackedScene" uid="uid://dt5hl2fwaucnw" path="res://locations/apartment/models/wall_writing.gltf" id="yr_wall_writing"]
+[ext_resource type="Material" path="res://locations/apartment/materials/M_Poster_MangaPages.tres" id="yr_manga_pages"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_gh0wr"]
 size = Vector3(4.04, 0.30001, 1.55)
@@ -432,6 +433,10 @@ points = PackedVector3Array(0.06817073, -0.0021138191, -0.0047202096, -0.0671138
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jx2e7"]
 shading_mode = 0
 albedo_color = Color(1, 0.86, 0.6, 1)
+
+[sub_resource type="QuadMesh" id="QuadMesh_manga"]
+material = ExtResource("yr_manga_pages")
+size = Vector2(2.2, 2.2)
 
 [sub_resource type="Environment" id="Environment_6oeiu"]
 background_mode = 1
@@ -1050,6 +1055,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.363931, 9.126367, -3.52397
 
 [node name="DeskCables" parent="YurchikRoom" unique_id=1783113624 instance=ExtResource("yr_desk_cables")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.437, 8.4, -3.0079994)
+
+[node name="MangaPages" type="MeshInstance3D" parent="YurchikRoom"]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -7.67, 10, -0.954)
+cast_shadow = 0
+mesh = SubResource("QuadMesh_manga")
 
 [node name="WallWriting" parent="YurchikRoom" unique_id=2013609549 instance=ExtResource("yr_wall_writing")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.325, 9.28, -2.91)

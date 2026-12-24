@@ -1,13 +1,13 @@
 [gd_resource type="StandardMaterial3D" format=3 uid="uid://cweivw4o8ddvq"]
 
-[ext_resource type="Texture2D" uid="uid://by2m4ny7h5swx" path="res://locations/apartment/textures/yr_west.png" id="1_kune2"]
+[ext_resource type="Texture2D" uid="uid://cq4244xw0qi50" path="res://locations/apartment/textures/T_Wall_RoomWindow_512_A.png" id="1_kune2"]
 
 [resource]
 resource_name = "yr_wall_window"
 specular_mode = 2
 albedo_texture = ExtResource("1_kune2")
-uv1_scale = Vector3(0.5, 0.5, 0.5)
-uv1_offset = Vector3(-1.1125, 3.625, -1.2125)
+uv1_scale = Vector3(0.25, 0.25, 0.25)
+uv1_offset = Vector3(-0.5, -0.3375, -0.36875)
 uv1_triplanar = true
 uv1_triplanar_sharpness = 8.0
 texture_filter = 2

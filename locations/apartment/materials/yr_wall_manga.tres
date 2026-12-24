@@ -1,6 +1,6 @@
 [gd_resource type="StandardMaterial3D" format=3 uid="uid://ckbqlmu2y2rac"]
 
-[ext_resource type="Texture2D" uid="uid://dhb425dcjgl2r" path="res://locations/apartment/textures/yr_south.png" id="1_kqwcj"]
+[ext_resource type="Texture2D" uid="uid://5xqiws5xb51" path="res://locations/apartment/textures/T_Wall_RoomManga_512_A.png" id="1_kqwcj"]
 
 [resource]
 resource_name = "yr_wall_manga"
