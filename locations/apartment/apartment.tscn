@@ -288,6 +288,9 @@
 [ext_resource type="PackedScene" uid="uid://bnesos10o64a6" path="res://locations/apartment/models/tablecloth.gltf" id="yr_tablecloth"]
 [ext_resource type="PackedScene" uid="uid://dt5hl2fwaucnw" path="res://locations/apartment/models/wall_writing.gltf" id="yr_wall_writing"]
 [ext_resource type="Material" path="res://locations/apartment/materials/M_Poster_MangaPages.tres" id="yr_manga_pages"]
+[ext_resource type="Material" path="res://locations/apartment/materials/M_Enamel_KitchenRadiator.tres" id="kt_radiator_mat"]
+[ext_resource type="Material" path="res://locations/apartment/materials/M_Enamel_KitchenPipe.tres" id="kt_pipe_mat"]
+[ext_resource type="Material" path="res://locations/apartment/materials/M_Pvc_KitchenWindow.tres" id="kt_pvc_mat"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_gh0wr"]
 size = Vector3(4.04, 0.30001, 1.55)
@@ -1282,6 +1285,12 @@ shape = SubResource("BoxShape3D_ey54t")
 [node name="KitchenWindow" parent="Kitchen/Windows" unique_id=1512717266 instance=ExtResource("rwindow")]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -2.0150006, 9.300001, 3.6999998)
 
+[node name="RoomWindow" parent="Kitchen/Windows/KitchenWindow" index="0" unique_id=579165173]
+surface_material_override/0 = ExtResource("kt_pvc_mat")
+
+[node name="RoomWindowSash_nocol" parent="Kitchen/Windows/KitchenWindow" index="1" unique_id=932647954]
+surface_material_override/0 = ExtResource("kt_pvc_mat")
+
 [node name="Col" type="StaticBody3D" parent="Kitchen/Windows/KitchenWindow" unique_id=720754608]
 
 [node name="Shape0" type="CollisionShape3D" parent="Kitchen/Windows/KitchenWindow/Col" unique_id=1475664241]
@@ -1299,6 +1308,10 @@ shape = SubResource("ConvexPolygonShape3D_ha11c")
 
 [node name="Radiator" parent="Kitchen/Heating" unique_id=950696552 instance=ExtResource("yr_radiator")]
 transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -2.3940003, 8.400001, 3.6099997)
+
+[node name="Radiator_nocol" parent="Kitchen/Heating/Radiator" index="0" unique_id=1361057151]
+surface_material_override/0 = ExtResource("kt_radiator_mat")
+surface_material_override/1 = ExtResource("kt_pipe_mat")
 
 [node name="Furniture" type="Node3D" parent="Kitchen" unique_id=2144278437]
 

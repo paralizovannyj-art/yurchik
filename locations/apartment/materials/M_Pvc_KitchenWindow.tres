@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" uid="uid://cdqt72k6d65vu" path="res://locations/apartment/textures/kt_pvc.png" id="1_tex"]
+
+[resource]
+resource_name = "M_Pvc_KitchenWindow"
+cull_mode = 2
+albedo_texture = ExtResource("1_tex")
+roughness = 0.45
+texture_filter = 2
