@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" uid="uid://dpjrn81jbmac2" path="res://locations/apartment/textures/ap_door_glass.png" id="1_tex"]
+
+[resource]
+resource_name = "M_Glass_HallDoubleDoor"
+cull_mode = 2
+albedo_texture = ExtResource("1_tex")
+roughness = 0.6
+texture_filter = 2

@@ -291,6 +291,7 @@
 [ext_resource type="Material" path="res://locations/apartment/materials/M_Enamel_KitchenRadiator.tres" id="kt_radiator_mat"]
 [ext_resource type="Material" path="res://locations/apartment/materials/M_Enamel_KitchenPipe.tres" id="kt_pipe_mat"]
 [ext_resource type="Material" path="res://locations/apartment/materials/M_Pvc_KitchenWindow.tres" id="kt_pvc_mat"]
+[ext_resource type="Material" path="res://locations/apartment/materials/M_Wood_HallNightstand.tres" id="ap_nightstand_mat"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_gh0wr"]
 size = Vector3(4.04, 0.30001, 1.55)
@@ -686,6 +687,9 @@ shape = SubResource("ConvexPolygonShape3D_icb2r")
 
 [node name="Nightstand" parent="Kvartira" unique_id=323400373 instance=ExtResource("ap_nightstand")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.249524, 8.398921, -0.6346725)
+
+[node name="Nightstand" parent="Kvartira/Nightstand" index="0"]
+surface_material_override/0 = ExtResource("ap_nightstand_mat")
 
 [node name="Col" type="StaticBody3D" parent="Kvartira/Nightstand" unique_id=852399341]
 
@@ -2674,6 +2678,7 @@ cull_mask = 1
 environment = SubResource("Environment_6oeiu")
 
 [editable path="Kvartira/Cornice"]
+[editable path="Kvartira/Nightstand"]
 [editable path="Kvartira/Sconce"]
 [editable path="Kvartira/SconceBulb"]
 [editable path="Kvartira/Skirting/HallNorth"]
