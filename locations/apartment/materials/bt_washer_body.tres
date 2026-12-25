@@ -6,6 +6,7 @@
 [resource]
 resource_name = "BtWasherBody"
 albedo_texture = ExtResource("1_r7e54")
+roughness = 0.5
 emission_enabled = true
 emission = Color(0.55, 1, 0.62, 1)
 emission_energy_multiplier = 0.6

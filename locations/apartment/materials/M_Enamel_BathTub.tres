@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" uid="uid://hc1b78dsdu3p" path="res://locations/apartment/textures/bt_fixtures.png" id="1_tex"]
+
+[resource]
+resource_name = "M_Enamel_BathTub"
+albedo_texture = ExtResource("1_tex")
+roughness = 0.35
+texture_filter = 2
