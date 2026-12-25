@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" uid="uid://kbh53i3tj00y" path="res://locations/apartment/textures/gc_black.png" id="1_tex"]
+
+[resource]
+resource_name = "M_Leather_ChairBlack"
+cull_mode = 2
+albedo_texture = ExtResource("1_tex")
+roughness = 0.55
+uv1_scale = Vector3(0.32, 0.32, 1)
+texture_filter = 2

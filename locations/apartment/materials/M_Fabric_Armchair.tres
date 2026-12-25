@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" uid="uid://c6ykrvwdo767c" path="res://locations/apartment/textures/yr_armchair.png" id="1_tex"]
+
+[resource]
+resource_name = "M_Fabric_Armchair"
+cull_mode = 2
+albedo_texture = ExtResource("1_tex")
+specular_mode = 2
+roughness = 0.9
+uv1_scale = Vector3(0.2, 0.2, 1)
+texture_filter = 2
