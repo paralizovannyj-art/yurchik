@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://lwocwbd25lew"]
+
+[ext_resource type="Texture2D" uid="uid://cgjuwk0ta5kr3" path="res://locations/apartment/textures/yr_dresser.png" id="1_tex"]
+
+[resource]
+resource_name = "M_Wood_RoomDresser"
+cull_mode = 2
+specular_mode = 2
+albedo_texture = ExtResource("1_tex")
+roughness = 0.9
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+uv1_offset = Vector3(0.14312, 0.11734, 0.22812)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 8.0
+texture_filter = 2

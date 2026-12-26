@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" uid="uid://d1obwpxxkk7w2" path="res://locations/apartment/textures/kt_microwave.png" id="1_tex"]
+[ext_resource type="Texture2D" uid="uid://coqouseb4ctcj" path="res://locations/apartment/textures/kt_microwave_glow.png" id="2_glow"]
+
+[resource]
+resource_name = "M_Plastic_KitchenMicrowave"
+specular_mode = 2
+albedo_texture = ExtResource("1_tex")
+roughness = 0.7
+emission_enabled = true
+emission_energy_multiplier = 0.6
+emission_texture = ExtResource("2_glow")
+uv1_scale = Vector3(1, 1, 1)
+uv1_offset = Vector3(0.25, 0.0312, 0.1875)
+uv1_triplanar = true
+uv1_triplanar_sharpness = 8.0
+texture_filter = 2
